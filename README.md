@@ -5,6 +5,7 @@
 A neofetch-style fetch, but for your network card.
 
 ![ethfetch](docs/screenshot.png)
+![ethfetch](docs/screenshot2.png)
 
 I wanted something like neofetch for the part of the machine that actually gets me online. `ethtool`, `ip`, `lspci` and `speedtest-cli` each know a piece of the answer, but I never found one tool that puts it all on a single screen. So I wrote it.
 
