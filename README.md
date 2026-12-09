@@ -63,7 +63,7 @@ Missing your vendor? Add it to `src/logos.h` (the vendor ID comes from `lspci -n
 
 - Linux only. It uses `ethtool` ioctls and `/sys`, no external programs.
 - Wired adapters only; Wi-Fi is skipped. IPv4 only for now.
-- Mostly tested on Arch with a Realtek gigabit card. Other cards should work, but I haven't tried them all, so bug reports are welcome.
+- Mostly tested on Artix with a Realtek gigabit card. Other cards should work, but I haven't tried them all, so bug reports are welcome.
 
 ## License
 
